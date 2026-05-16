@@ -1,0 +1,6 @@
+﻿Items: {
+	VampireCrownItem: {
+		DisplayName: Vampire Crown Item
+		Tooltip: ""
+	}
+}

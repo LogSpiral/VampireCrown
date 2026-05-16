@@ -1,0 +1,12 @@
+Items: {
+	VampireCrownItem: {
+		DisplayName: 吸血鬼皇冠
+		Tooltip:
+			'''
+			猎杀巨量的吸血鬼
+			最后将旗帜与残翼凝结成这顶嗜血皇冠
+
+			吸取造成伤害的1%，最高3，保底1 
+			'''
+	}
+}
